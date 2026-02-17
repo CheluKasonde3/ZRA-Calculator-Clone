@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>PAYE Calculator</title>
+	<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="navbar"><div class="navbar-top"><div class="navbar-content">
+	<img src="ZRA-logo-01.png" alt="ZRA Logo" class="logo"></div>
+	<div class="navbar-menu">
+	<a href="#">HOME</a>
+	<a href="#">REGISTRATION</a>
+	<a href="#">BUSINESS</a>
+	<a href="#">CUSTOMS</a>
+	<a href="#">PUBLICATIONS</a>
+	<a href="#">STATISTICS</a>
+	<a href="#">TAX PORTAL</a>
+	<a href="#">TAX TOOLS</a>
+	<a href="#">SMART INVOICE</a>
+	<a href="#">TAXPAYER RELATIONS</a>
+</div>
+</header>
+<div class="container">
+<div class="calculator">
+<h2>PAYE Calculator</h2>
+<div class="section"><label>Basic Pay</label><div class="row">
+	<input type="number" id="basic_pay" min="0"><span>K</span><span id="display_basic">0</span></div></div>
+<div class="section"><label>Allowances</label><div class="row"><input type="number" id="allowances" min="0"><span>K</span><span id="display_allow">0</span></div></div>
+<div class="result"><strong>Gross/Taxable Pay</strong><span>K <span id="gross_pay">0</span></span></div>
+
+<div class="section"><label>Statutory Contributions</label></div>
+<div class="section small"><label>NAPSA (5%)</label><div class="row"><input type="number" id="napsa" min="0"><span>K</span><span id="display_napsa">0</span></div></div>
+<div class="section small"><label>National Health Insurance</label><div class="row"><input type="number" id="health" min="0"><span>K</span><span id="display_health">0</span></div></div>
+<div class="result"><strong>Total Contributions</strong><span>K <span id="total_contrib">0</span></span></div>
+
+<div class="result"><strong>PAYE Tax</strong><span>K <span id="paye_tax">0</span></span></div>
+<div class="result"><strong>Total Deductions</strong><span>K <span id="total_deduct">0</span></span></div>
+<div class="result highlight"><strong>Net Salary</strong><span>K <span id="net_pay">0</span></span></div>
+
+<table class="tax_bands"><tr><th>Tax Band</th><th>Range</th><th>Rate</th><th>Amount</th></tr>
+<tr><td>First</td><td>K5,100.00</td><td>0%</td><td id="band1">0</td></tr>
+<tr><td>Second</td><td>K5,100.01-K7,100.00</td><td>20%</td><td id="band2">0</td></tr>
+<tr><td>Third</td><td>K7,100.01-K9,200.00</td><td>30%</td><td id="band3">0</td></tr>
+<tr><td>Fourth</td><td>K9,200.01+</td><td>37%</td><td id="band4">0</td></tr></table>
+<button onclick="clearAll()">Clear</button>
+</div></div>
+<script src="script.js"></script></body></html>

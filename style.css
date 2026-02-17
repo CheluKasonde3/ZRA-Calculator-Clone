@@ -1,0 +1,202 @@
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: Arial, Helvetica, sans-serif; 
+}
+body { 
+    background: url("scientific-calculator.jpg") center/cover no-repeat; 
+    background-attachment: fixed; 
+}
+.navbar { 
+    background: rgb(249, 249, 249); 
+    box-shadow: 0 2px 5px rgba(0,0,0,.1); 
+    position: sticky; top: 0; z-index: 100; 
+}
+.navbar-top { 
+    background: #0068a9; 
+    padding: 12px 0; 
+}
+.navbar-content { 
+    max-width: 1200px; 
+    margin: 0 auto; 
+    padding: 0 20px; 
+    display: flex; 
+    align-items: center; 
+}
+.logo { 
+    height: 50px; 
+    width: auto; 
+}
+.navbar-menu { 
+    display: flex; 
+    background: #C0A062; 
+    border-top: 1px solid #ddd; 
+    padding: 0; 
+    margin: 0; 
+}
+.navbar-menu a { 
+    flex: 1; 
+    padding: 15px 20px; 
+    text-align: center; 
+    text-decoration: none; 
+    color: #f8fafb; 
+    font-size: 13px; 
+    font-weight: 600; 
+    border-right: 1px solid #ddd; 
+    transition: background 0.3s; 
+}
+.navbar-menu a:hover { 
+    background: #e0e0e0; 
+}
+.navbar-menu a:last-child { 
+    border-right: none; 
+}
+.container { 
+    max-width: 700px; 
+    margin: 30px auto; 
+}
+.calculator { 
+    background: white; 
+    padding: 30px; 
+    box-shadow: 0 5px 25px rgba(0,0,0,.25); 
+}
+h2 { 
+    text-align: center; 
+    margin-bottom: 20px; 
+    color: #333; 
+    text-transform: uppercase; 
+    border-bottom: 2px solid #ddd; 
+    padding-bottom: 10px; 
+}
+.section { 
+    margin-bottom: 15px; 
+}
+.section label { 
+    display: block; 
+    color: #666; 
+    font-weight: 600; 
+    margin-bottom: 8px; 
+}
+.section.small { 
+    margin-bottom: 10px; 
+}
+.row { 
+    display: flex; 
+    gap: 5px; 
+    align-items: center; 
+}
+.row input { 
+    flex: 1; 
+    height: 32px; 
+    padding: 5px 10px; 
+    border: 1px solid #ccc; 
+}
+.row span { 
+    color: #666; 
+    font-weight: 600; 
+}
+.result { 
+    display: flex; 
+    justify-content: space-between; 
+    padding: 10px; 
+    background: #f9f9f9; 
+    border-bottom: 1px solid #ddd; 
+    margin-bottom: 5px; 
+}
+.result.highlight { 
+    background: #e8f4f8; 
+    font-weight: bold; 
+    font-size: 16px; 
+    border: 2px solid #0068a9; 
+}
+.tax_bands { 
+    width: 100%; 
+    margin-top: 20px; 
+    border-collapse: collapse; 
+    text-align: center; 
+}
+.tax_bands th, .tax_bands td { 
+    border: 1px solid #ddd; 
+    padding: 10px; 
+}
+.tax_bands th { 
+    background: #f5f5f5; 
+    font-weight: 600; 
+}
+button { 
+    width: 100%; 
+    padding: 12px; 
+    background: #0068a9; 
+    color: white; 
+    border: none; 
+    font-size: 16px; 
+    font-weight: 600; 
+    cursor: pointer; 
+    margin-top: 15px; 
+} 
+.section { 
+    margin-bottom: 15px; 
+}
+.section label { 
+    display: block; 
+    color: #666; 
+    font-weight: 600; 
+    margin-bottom: 8px; 
+}
+.section.small { 
+    margin-bottom: 10px; 
+}
+.row { 
+    display: flex; 
+    gap: 5px; 
+    align-items: center;
+}
+.row input { 
+    flex: 1; 
+    height: 32px; 
+    padding: 5px 10px; 
+    border: 1px solid #ccc; 
+}
+.row span { 
+    color: #666; 
+    font-weight: 600; 
+}
+.result { 
+    display: flex; 
+    justify-content: space-between; 
+    padding: 10px; background: #f9f9f9; 
+    border-bottom: 1px solid #ddd; 
+    margin-bottom: 5px; 
+}
+.result.highlight { 
+    background: #e8f4f8; 
+    font-weight: bold; 
+    font-size: 16px; 
+    border: 2px solid #0068a9; 
+}
+.tax_bands { 
+    width: 100%; 
+    margin-top: 20px; 
+    border-collapse: collapse; 
+    text-align: center; 
+}
+.tax_bands th, .tax_bands td { 
+    border: 1px solid #ddd; 
+    padding: 10px; 
+}
+.tax_bands th { 
+    background: #f5f5f5; 
+    font-weight: 600; 
+}
+button { 
+    width: 100%; 
+    padding: 12px; 
+    background: #0068a9;
+    color: white; 
+    border: none;
+    font-size: 16px; 
+    font-weight: 600; 
+    cursor: pointer; 
+    margin-top: 15px; 
+}
